@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build && node -e \"const fs=require('fs'); fs.copyFileSync('dist/index.html', 'dist/404.html'); fs.writeFileSync('dist/.nojekyll', ''); fs.writeFileSync('.nojekyll', ''); fs.cpSync('dist', 'docs', {recursive: true}); fs.cpSync('dist/assets', 'assets', {recursive: true});\"",
+    "dev": "node -e \"const fs=require('fs'); fs.copyFileSync('index.html.template', 'index.html');\" && vite",
+    "build": "node -e \"const fs=require('fs'); fs.copyFileSync('index.html.template', 'index.html');\" && vite build && node -e \"const fs=require('fs'); fs.copyFileSync('dist/index.html', 'index.html'); fs.copyFileSync('dist/index.html', '404.html'); fs.copyFileSync('dist/index.html', 'dist/404.html'); fs.writeFileSync('dist/.nojekyll', ''); fs.writeFileSync('.nojekyll', ''); fs.cpSync('dist', 'docs', {recursive: true}); fs.cpSync('dist/assets', 'assets', {recursive: true});\"",
     "preview": "vite preview"
   },
   "dependencies": {
