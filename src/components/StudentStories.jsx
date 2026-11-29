@@ -47,12 +47,12 @@ export default function StudentStories({
           </p>
 
           {/* Filter Pills */}
-          <div className="flex flex-wrap items-center justify-center gap-2 mt-6">
+          <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 mt-6">
             {filters.map((f) => (
               <button
                 key={f.id}
                 onClick={() => setSelectedFilter(f.id)}
-                className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all ${
+                className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all whitespace-nowrap ${
                   selectedFilter === f.id
                     ? 'bg-rose-600 text-white shadow-md shadow-rose-600/30 scale-105'
                     : darkMode

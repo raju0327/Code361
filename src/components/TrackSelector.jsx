@@ -53,7 +53,7 @@ export default function TrackSelector({
         </div>
 
         {/* Track Selection Tabs */}
-        <div className="flex items-center justify-start lg:justify-center gap-2 overflow-x-auto pb-4 no-scrollbar mb-8">
+        <div className="flex flex-wrap items-center justify-center gap-2.5 pb-2 mb-8">
           {tracks.map((track) => {
             const Icon = getTrackIcon(track.id);
             const isActive = track.id === activeTrackId;
