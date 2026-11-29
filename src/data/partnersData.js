@@ -1,0 +1,20 @@
+export const hiringPartnersData = [
+  { name: "Aspire Systems", category: "Tier-1 IT Solutions", badge: "Hiring Partner" },
+  { name: "Apexon", category: "Digital Engineering", badge: "Product Partner" },
+  { name: "Birlasoft", category: "Enterprise Cloud & AI", badge: "Fortune Partner" },
+  { name: "Centric Consulting", category: "Global Tech Services", badge: "Hiring Partner" },
+  { name: "Adecco Tech", category: "Global Talent Network", badge: "Strategic Partner" },
+  { name: "Admiral Group", category: "FinTech & Insurance", badge: "Global Partner" },
+  { name: "360Logica", category: "Software Testing Lab", badge: "QA Partner" },
+  { name: "Artech Information Systems", category: "IT Staffing & Consulting", badge: "Hiring Partner" },
+  { name: "Ciklum", category: "Digital Experience & AI", badge: "Product Partner" },
+  { name: "Cognizant", category: "Global Systems Integrator", badge: "Hiring Partner" },
+  { name: "Zoho Corporation", category: "SaaS & Cloud Software", badge: "Preferred Employer" },
+  { name: "Freshworks", category: "Customer Engagement SaaS", badge: "Product Partner" },
+  { name: "Hexaware Technologies", category: "Automation & Cloud", badge: "Hiring Partner" },
+  { name: "Virtusa", category: "Digital Engineering & FinTech", badge: "Hiring Partner" },
+  { name: "Thoughtworks", category: "Technology Consultancy", badge: "Elite Partner" },
+  { name: "Capgemini", category: "Global Consulting & Tech", badge: "Hiring Partner" },
+  { name: "TCS", category: "Global IT Services", badge: "Enterprise Partner" },
+  { name: "Infosys", category: "Next-Gen Digital Services", badge: "Enterprise Partner" }
+];
